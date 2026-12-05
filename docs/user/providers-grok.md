@@ -10,11 +10,13 @@ Run Grok Build locally in T3 Code through the bundled Cursor SDK.
 
 Each Grok Build instance keeps its own login separate from the desktop app and CLI. A configured `CURSOR_API_KEY` overrides browser sign-in. **Change account** or **Sign out** stops running threads for that instance while keeping history (to revoke a key early, delete it in your account dashboard).
 
+For the installed Grok CLI and its native model list, add the separate [Grok CLI provider](./providers-grok-cli.md) in T3 Code settings.
+
 ## Upgrading
 
 Existing Cursor SDK threads, provider settings, and sign-in carry over. If you configure T3 Code with provider IDs, Grok Build still uses `cursor`. The SDK still uses `CURSOR_API_KEY` and the CLI still accepts `agent` commands.
 
-Threads from the retired Grok Build ACP integration remain readable in T3 Code. To continue work, choose Grok Build or another provider. T3 Code can carry conversation context forward, while the new provider starts its own session. Set up Grok Build sign-in if you previously used the Grok CLI or `XAI_API_KEY` with the ACP integration.
+Grok Build and Grok CLI are separate providers with separate sign-in. Existing Grok CLI threads can continue with the Grok CLI provider; its setup uses the installed `grok` binary and `grok login` or an `XAI_API_KEY` set on that provider instance.
 
 ## Capabilities and limits
 
